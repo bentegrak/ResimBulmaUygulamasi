@@ -1,0 +1,103 @@
+/* Formu saran ana kapsayıcı */
+.form-wrapper {
+    display: flex;
+    /* Flexbox yapısını aktif eder */
+    flex-direction: column;
+    /* Elemanları dikey (alt alta) dizer */
+    width: 100%;
+    /* Tam genişlik kaplar */
+    margin: 20px 0px;
+    /* Üst ve alttan boşluk verir */
+}
+
+/* Formun kendisi */
+#form {
+    display: flex;
+    /* Form içeriğini flex yapar */
+    flex-direction: column;
+    /* Elemanları dikey hizalar */
+    /* justify-content: center; */
+    /* Dikey ortalama (şu an kullanılmıyor) */
+    align-items: center;
+    /* Elemanları yatayda ortalar */
+}
+
+/* Arama input alanı */
+#searchInput {
+    width: 75%;
+    /* Form genişliğinin %75’ini kaplar */
+    padding: 5px;
+    /* İç boşluk verir */
+    border-radius: 5px;
+    /* Köşeleri yuvarlatır */
+    text-align: center;
+    /* Yazıyı ortalar */
+}
+
+/* Butonları saran kapsayıcı */
+.button-wrapper {
+    margin: 10px 0px;
+    /* Üst ve alt boşluk */
+}
+
+/* Arama butonu */
+#searchButton {
+    width: 110px;
+    /* Buton genişliği */
+    border-radius: 5px;
+    /* Köşeleri yuvarlatır */
+    border: none;
+    /* Kenarlığı kaldırır */
+    padding: 5px;
+    /* İç boşluk */
+    background-color: #464646;
+    /* Koyu gri arka plan */
+    color: #fff;
+    /* Beyaz yazı rengi */
+    box-shadow: 1px 3px 5px lightgrey;
+    /* Hafif gölge efekti */
+}
+
+/* Temizleme butonu */
+#clearButton {
+    width: 110px;
+    /* Buton genişliği */
+    border-radius: 5px;
+    /* Köşeleri yuvarlatır */
+    border: none;
+    /* Kenarlığı kaldırır */
+    padding: 5px;
+    /* İç boşluk */
+    background-color: #cc3838;
+    /* Kırmızı arka plan (silme vurgusu) */
+    color: #fff;
+    /* Beyaz yazı rengi */
+    box-shadow: 1px 3px 5px lightgrey;
+    /* Gölge efekti */
+}
+
+/* Resim/kart listesini saran alan */
+.imageList-wrapper {
+    display: flex;
+    /* Flexbox yapısı */
+    flex-direction: row;
+    /* Elemanları yan yana dizer */
+    flex-wrap: wrap;
+    /* Ekran dolunca alt satıra geçirir */
+    justify-content: center;
+    /* Ortalar */
+}
+
+/* Kart tasarımı */
+.imageList-wrapper>.card {
+    margin: 20px;
+    /* Kartlar arası boşluk */
+    border: 1px solid grey;
+    /* Kart çerçevesi */
+    padding: 15px;
+    /* İç boşluk */
+    border-radius: 5px;
+    /* Köşeleri yuvarlatır */
+    box-shadow: 3px 5px 8px grey;
+    /* Kart gölge efekti */
+}
